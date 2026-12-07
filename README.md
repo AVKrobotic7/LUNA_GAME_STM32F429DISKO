@@ -1,4 +1,4 @@
-# LUNA_GAME_STM32F429DISKO
+# LUNA_GAME_STM32F429DISCOVERY
 is a real-time embedded two-stage arcade game written in C for the **STM32F429** microcontroller
 # 🌕🚀 LUNA GAME V1.1 — Embedded Lunar Rover Expedition for STM32F429
 
