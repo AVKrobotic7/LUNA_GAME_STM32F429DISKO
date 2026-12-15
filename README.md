@@ -84,9 +84,9 @@ is a real-time embedded two-stage arcade game written in C for the **STM32F429**
 | :---: | :---: | :---: |
 | ![Screen 1](docs/select_car.jpg) |![ Screen 2](docs/display_start.jpg) | ![ Screen 3](docs/display_1.jpg) |
 
-| Display 5: Start of the lunar rover race | Display 6: An asteroid crashes into the Moon |  Display 7: END| 
+| Display 5: Start of the lunar rover race | Display 6: An asteroid crashes into the Moon |  Display 7: The moon dragon attacks| 
 | :---: | :---: | :---: |
-| ![Screen 5](docs/display_2.jpg) |![ Screen 6](docs/display_3.jpg) | ![ Screen 7](docs/display_end.jpg.jpg) |
+| ![Screen 5](docs/display_2.jpg) |![ Screen 6](docs/display_3.jpg) | ![ Screen 7](docs/display_end.jpg) |
 
 
 
