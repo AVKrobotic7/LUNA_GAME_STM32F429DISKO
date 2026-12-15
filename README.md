@@ -75,6 +75,22 @@ is a real-time embedded two-stage arcade game written in C for the **STM32F429**
 
 ---
 
+## 📸 Schematic & Assembled Hardware Preview
+| assembled board,  STM32F429 DISCO display, external buttons, and SD, with audio decoder chips DAC I2S UDA1334 | 
+| :---: |
+| ![Hardware Setup](docs/board.jpg) | 
+
+| Display 1: Choosing a lunar rover | Display 2: Moon landing |  Display 4: The lunar rover rolls off the lander | 
+| :---: | :---: | :---: |
+| ![Screen 1](docs/select_car.jpg) |![ Screen 2](docs/display_start.jpg) | ![ Screen 3](docs/display_1.jpg) |
+
+| Display 5: Start of the lunar rover race | Display 6: An asteroid crashes into the Moon |  Display 7: END| 
+| :---: | :---: | :---: |
+| ![Screen 5](docs/display_2.jpg) |![ Screen 6](docs/display_3.jpg) | ![ Screen 7](docs/display_end.jpg.jpg) |
+
+
+
+
 ## 📂 Project File Structure
 
 ```text
